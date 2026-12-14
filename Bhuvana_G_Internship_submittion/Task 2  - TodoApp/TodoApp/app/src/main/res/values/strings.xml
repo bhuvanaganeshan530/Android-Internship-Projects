@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My To-Do</string>
+
+    <!-- Login -->
+    <string name="login_subtitle">Log in to see your tasks</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="button_login">Log in</string>
+    <string name="link_go_signup">New here? Create an account</string>
+    <string name="error_email_required">Please enter your email</string>
+    <string name="error_password_required">Please enter your password</string>
+    <string name="error_login_failed">Incorrect email or password</string>
+
+    <!-- Sign up -->
+    <string name="signup_title">Create account</string>
+    <string name="signup_subtitle">Your tasks stay private to your account</string>
+    <string name="hint_name">Full name</string>
+    <string name="hint_password_new">Password (min. 6 characters)</string>
+    <string name="button_register">Register</string>
+    <string name="link_go_login">Already have an account? Log in</string>
+    <string name="error_name_required">Please enter your name</string>
+    <string name="error_email_invalid">Please enter a valid email address</string>
+    <string name="error_password_short">Password must be at least %1$d characters</string>
+    <string name="error_email_taken">An account with this email already exists</string>
+    <string name="message_account_created">Account created. Please log in.</string>
+
+    <!-- Task list -->
+    <string name="greeting">Hi, %1$s</string>
+    <string name="button_logout">Log out</string>
+    <string name="button_add_task">Add task</string>
+    <string name="empty_state">Nothing to do yet 🎉\nTap \"Add task\" to create your first task.</string>
+    <string name="cd_mark_complete">Mark task as complete</string>
+    <string name="cd_delete_task">Delete task</string>
+
+    <!-- Add task dialog -->
+    <string name="dialog_add_title">New task</string>
+    <string name="hint_task_title">Task name</string>
+    <string name="hint_task_notes">Notes (optional)</string>
+    <string name="button_save">Save</string>
+    <string name="button_cancel">Cancel</string>
+    <string name="error_task_title_required">Please enter a task name</string>
+
+    <!-- Delete dialog -->
+    <string name="dialog_delete_title">Delete task?</string>
+    <string name="dialog_delete_message">\"%1$s\" will be permanently deleted.</string>
+    <string name="button_delete">Delete</string>
+    <string name="message_task_deleted">Task deleted</string>
+</resources>

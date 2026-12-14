@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quiz App</string>
+
+    <!-- Welcome -->
+    <string name="welcome_emoji">🧠</string>
+    <string name="welcome_title">General Knowledge Quiz</string>
+    <string name="welcome_info">%1$d multiple-choice questions.\nHow many can you get right?</string>
+    <string name="button_start">Start</string>
+
+    <!-- Question screen -->
+    <string name="question_counter">Question %1$d of %2$d</string>
+    <string name="score_so_far">Score: %1$d</string>
+    <string name="button_next">Next</string>
+    <string name="button_see_results">See results</string>
+    <string name="feedback_correct">Correct!</string>
+    <string name="feedback_wrong">Wrong. The correct answer is %1$s.</string>
+
+    <!-- Results -->
+    <string name="result_title">Quiz complete! Your score</string>
+    <string name="result_score">%1$d / %2$d</string>
+    <string name="result_correct">Correct: %1$d</string>
+    <string name="result_incorrect">Incorrect: %1$d</string>
+    <string name="result_percent">%1$d%% correct</string>
+    <string name="button_restart">Restart Quiz</string>
+    <string name="message_outstanding">Outstanding!</string>
+    <string name="message_great">Great job!</string>
+    <string name="message_good">Good effort!</string>
+    <string name="message_keep_going">Keep practising, you\'ll get there!</string>
+</resources>

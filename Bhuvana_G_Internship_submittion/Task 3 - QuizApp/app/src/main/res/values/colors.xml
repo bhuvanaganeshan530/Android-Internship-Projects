@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#5E35B1</color>
+    <color name="primary_dark">#311B92</color>
+    <color name="accent">#7E57C2</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#5F6368</color>
+
+    <color name="option_bg">#FFFFFF</color>
+    <color name="option_stroke">#D1C4E9</color>
+    <color name="option_text">#212121</color>
+    <color name="option_result_text">#FFFFFF</color>
+
+    <!-- Both pass 4.5:1 contrast with white text -->
+    <color name="correct">#2E7D32</color>
+    <color name="wrong">#C62828</color>
+
+    <color name="ripple">#205E35B1</color>
+    <color name="window_bg">#F6F3FC</color>
+</resources>
